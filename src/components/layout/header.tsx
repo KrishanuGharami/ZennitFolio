@@ -25,7 +25,7 @@ export function Header() {
         <div className="mr-4 hidden md:flex">
           <Link href="#home" className="mr-6 flex items-center space-x-2">
             <Code2 className="h-6 w-6 text-primary" />
-            <span className="hidden font-bold sm:inline-block">Zenithfolio</span>
+            <span className="hidden font-bold sm:inline-block">ZennitFolio</span>
           </Link>
           <nav className="flex items-center gap-6 text-sm">
             {navLinks.map((link) => (
@@ -57,7 +57,7 @@ export function Header() {
                 onClick={closeSheet}
               >
                 <Code2 className="mr-2 h-6 w-6 text-primary" />
-                <span className="font-bold">Zenithfolio</span>
+                <span className="font-bold">ZennitFolio</span>
               </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
@@ -78,7 +78,7 @@ export function Header() {
           <div className="flex-1 md:hidden">
             <Link href="#home" className="flex items-center space-x-2">
               <Code2 className="h-6 w-6 text-primary" />
-              <span className="font-bold">Zenithfolio</span>
+              <span className="font-bold">ZennitFolio</span>
             </Link>
           </div>
           <nav className="flex items-center">

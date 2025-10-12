@@ -11,7 +11,7 @@ export function Footer() {
           <div className="flex items-center">
             <Code2 className="mr-2 h-6 w-6 text-primary" />
             <p className="text-sm text-muted-foreground">
-              &copy; {new Date().getFullYear()} Zenithfolio. All rights
+              &copy; {new Date().getFullYear()} ZennitFolio. All rights
               reserved.
             </p>
           </div>
