@@ -63,8 +63,7 @@ export function HomeSection() {
 
         {/* Description */}
         <p className="text-gray-400 max-w-2xl mx-auto mb-10">
-          Clean, production-ready, responsive UI component code. <br />
-          Crafted in India 🇮🇳 for modern React developers using TailwindCSS.
+          Polished, production-ready, responsive user interface component code.  Designed in India 🇮🇳 for contemporary React developers utilizing TailwindCSS.
         </p>
 
         {/* Email form */}
