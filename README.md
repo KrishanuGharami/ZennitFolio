@@ -52,11 +52,11 @@ Highlights:
 
 Powered by:
 
-ZennitUI’s Hero component
+-  ZennitUI’s Hero component
 
-Tailwind CSS for styling
+-  Tailwind CSS for styling
 
-React Hook Form + zod for form validation
+-  React Hook Form + zod for form validation
 
 ✨ Designed by Team Zennit to provide a high-impact landing experience for creatives and developers.
 
