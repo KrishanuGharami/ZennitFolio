@@ -58,6 +58,7 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 
 ## 📁 Folder Structure
 
+```
 ├── components/ # Reusable UI components (Buttons, Cards, etc.)
 ├── features/ # AI tool, Projects, Contact form logic
 ├── pages/ # Next.js routes
@@ -66,6 +67,7 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 ├── utils/ # Helpers and constants
 ├── app/ # App directory with layout and sections
 └── README.md
+```
 
 ---
 
