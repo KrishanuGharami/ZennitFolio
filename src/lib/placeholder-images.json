@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract digital art for project 1",
+      "imageUrl": "https://image2url.com/images/1760247024445-f8febb23-4855-4154-bcf5-09bc2395e220.png",
+      "imageHint": "abstract tech"
+    },
+    {
+      "id": "project-2",
+      "description": "Abstract digital art for project 2",
+      "imageUrl": "https://image2url.com/images/1760247272517-774bf0c8-eb4a-4a5b-92f5-7d5dd8eea218.png",
+      "imageHint": "vibrant code"
+    },
+    {
+      "id": "project-3",
+      "description": "Abstract digital art for project 3",
+      "imageUrl": "https://image2url.com/images/1760247371578-bf87ebba-98e6-48c7-a659-21dce74f2fc4.png",
+      "imageHint": "glowing circuit"
+    },
+    {
+      "id": "project-4",
+      "description": "Abstract digital art for project 4",
+      "imageUrl": "https://image2url.com/images/1760247496263-d3133170-4184-4759-846c-c2a471580256.png",
+      "imageHint": "network lines"
+    },
+    {
+      "id": "project-5",
+      "description": "Abstract digital art for project 5",
+      "imageUrl": "https://image2url.com/images/1760247615844-4cb874f9-20ab-45c1-a265-57f77bd0aef9.png",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "project-6",
+      "description": "Abstract digital art for project 6",
+      "imageUrl": "https://image2url.com/images/1760247730394-add9be6d-5419-462e-8e42-e35e9e7ed559.png",
+      "imageHint": "futuristic design"
+    }
+  ]
+}
