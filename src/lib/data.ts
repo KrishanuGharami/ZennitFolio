@@ -102,7 +102,7 @@ export const socialLinks = [
   },
   {
     name: 'LinkedIn',
-    url: '#',
+    url: 'https://www.linkedin.com/in/krishanugharami/',
     icon: Linkedin,
   },
   {
