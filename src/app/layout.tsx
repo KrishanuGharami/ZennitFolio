@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="icon" href="https://github.com/KrishanuGharami/ZennitFolio/blob/ZennitFolio/src/app/favicon.ico" />
+        <link rel="icon" href="https://image2url.com/images/1760300539432-571d858b-c0d4-4406-bae3-0a738faaa792.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
