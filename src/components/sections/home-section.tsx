@@ -58,8 +58,7 @@ export function HomeSection() {
           <span className="text-violet-500">ZennitFolio</span>
         </h1>
         <h2 className="text-2xl sm:text-4xl font-semibold text-gray-300 mb-6">
-          A React + Tailwind Component Library launching on <br />
-          <span className="text-white">27th August</span>
+          React + Tailwind CSS + ZennitUI
         </h2>
 
         {/* Description */}
