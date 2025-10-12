@@ -148,7 +148,7 @@ yarn dev
 
 -  Have questions or want to collaborate ?
   
--  Feel free to reach out to me: 
+-  Feel free to reach out to me: [**24krishanugharami@gmail.com**](mailto:24krishanugharami@gmail.com)
 
 ### 🌐 Links
 
