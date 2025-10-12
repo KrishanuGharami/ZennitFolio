@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Code2 } from 'lucide-react';
+import Image from 'next/image';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 
@@ -9,7 +9,13 @@ export function Footer() {
       <div className="container mx-auto max-w-screen-2xl px-4">
         <div className="flex flex-col-reverse justify-between gap-y-8 pb-6 pt-10 lg:flex-row lg:items-center lg:pb-10">
           <div className="flex items-center">
-            <Code2 className="mr-2 h-6 w-6 text-primary" />
+             <Image
+              src="https://image2url.com/images/1760290915374-5e94ef86-ec9e-4685-bf43-b8e2ddae8882.png"
+              alt="ZennitFolio Logo"
+              width={24}
+              height={24}
+              className="mr-2 h-6 w-6"
+            />
             <p className="text-sm text-muted-foreground">
               &copy; {new Date().getFullYear()} ZennitFolio. All rights
               reserved.
