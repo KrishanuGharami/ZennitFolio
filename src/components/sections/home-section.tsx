@@ -44,16 +44,6 @@ export function HomeSection() {
     >
       {/* Background Gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-violet-900/30 via-black to-black" />
-
-      {/* Navbar is in Header component, so this part is not needed here. But for standalone, it's here. I'll remove it in integration. */}
-      {/* 
-      <header className="w-full max-w-7xl mx-auto flex justify-between items-center px-6 py-4 relative z-10">
-        <div className="flex items-center space-x-2">
-          <div className="w-6 h-6 bg-violet-600 rounded-md"></div>
-          <h1 className="font-bold text-lg">Nexacrft</h1>
-        </div>
-      </header> 
-      */}
       
       {/* Content */}
       <main className="relative z-10 text-center px-6 mt-10">
@@ -64,8 +54,8 @@ export function HomeSection() {
 
         {/* Headings */}
         <h1 className="text-4xl sm:text-6xl font-semibold tracking-tighter mb-4">
-          We’re building{' '}
-          <span className="text-violet-500">something exciting</span>
+          I'm building{' '}
+          <span className="text-violet-500">ZennitFolio</span>
         </h1>
         <h2 className="text-2xl sm:text-4xl font-semibold text-gray-300 mb-6">
           A React + Tailwind Component Library launching on <br />
