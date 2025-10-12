@@ -11,7 +11,6 @@ import {
   GitBranch,
   Linkedin,
   Github,
-  Twitter,
 } from 'lucide-react';
 
 export const projects = [
