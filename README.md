@@ -169,6 +169,8 @@ yarn dev
 -  ShadCN UI
 
 -  Radix UI
+
+-  Lucid
   
 -  Google Genkit
 
