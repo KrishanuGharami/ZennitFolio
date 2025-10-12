@@ -116,7 +116,7 @@ yarn dev
 
 | Home                                             | AI Tool                                                | Projects                                                 |
 | ------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------- |
-| ![Home](<img width="1898" height="734" alt="Screenshot 2025-10-13 003327" src="https://github.com/user-attachments/assets/47ed50e2-6eb2-4f08-82a0-40cd4aa847fb" />) | ![AI Tool](https://zennitfolio.vercel.app/ai-tool.png) | ![Projects](https://zennitfolio.vercel.app/projects.png) |
+| ![Home](https://github.com/user-attachments/assets/47ed50e2-6eb2-4f08-82a0-40cd4aa847fb) | ![AI Tool](https://zennitfolio.vercel.app/ai-tool.png) | ![Projects](https://zennitfolio.vercel.app/projects.png) |
 
 ### 📮 Contact
 
