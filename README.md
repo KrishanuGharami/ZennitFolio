@@ -34,6 +34,32 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 
 ## 🧪 Key Features Breakdown
 
+### 🏠 Hero Section (Home Page)
+
+Built with the ZennitUI Hero Component, this section creates a striking first impression with a modern design and a call-to-action.
+
+Highlights:
+
+-  🌌 Elegant Gradient Background: A stunning purple gradient background sets a bold, professional tone.
+
+-  🧲 Conversion-Focused Design: Includes an email capture form (waitlist or newsletter) to convert visitors into leads or subscribers.
+
+-  💬 Engaging Messaging: Clear, concise headline and subtext to introduce you and your work.
+
+-  📱 Responsive & Accessible: Optimized for all screen sizes and keyboard navigation.
+
+-  ⚙️ Customizable: Built on top of Tailwind CSS, making it easy to tweak styles and content.
+
+Powered by:
+
+ZennitUI’s Hero component
+
+Tailwind CSS for styling
+
+React Hook Form + zod for form validation
+
+✨ Designed by Team Zennit to provide a high-impact landing experience for creatives and developers.
+
 ### 🔮 AI Style Guide Generator
 > A unique feature powered by **Google Genkit**. Input a website URL and the tool will analyze the site to generate a style guide including:
 - Primary colors
