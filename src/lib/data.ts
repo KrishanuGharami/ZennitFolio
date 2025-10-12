@@ -97,7 +97,7 @@ export const skills = [
 export const socialLinks = [
   {
     name: 'GitHub',
-    url: '#',
+    url: 'https://github.com/KrishanuGharami',
     icon: Github,
   },
   {
