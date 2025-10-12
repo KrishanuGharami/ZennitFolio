@@ -165,9 +165,7 @@ yarn dev
 -  ZennitUI
 
 -  ShadCN UI
-
-
-
+  
 -  Google Genkit
 
 Made with ❤️ by Krishanu Gharami
