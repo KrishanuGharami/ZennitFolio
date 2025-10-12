@@ -154,7 +154,7 @@ yarn dev
 
 -  🔗 Live Website: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 
--  🧑‍💻 GitHub Repo: [github/ZennitFolio](https://github.com/KrishanuGharami/ZennitFolio)
+-  🧑‍💻 GitHub Repo: [github.com/KrishanuGharami/ZennitFolio](https://github.com/KrishanuGharami/ZennitFolio)
 
 ### 🙌 Acknowledgements
 
