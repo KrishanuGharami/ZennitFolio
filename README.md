@@ -160,6 +160,8 @@ yarn dev
 
 -  Next.js
 
+-  React.js
+
 -  Tailwind CSS
 
 -  ZennitUI
