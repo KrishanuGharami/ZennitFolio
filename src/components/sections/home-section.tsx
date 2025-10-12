@@ -91,7 +91,7 @@ export function HomeSection() {
             ) : submitted ? (
               'Subscribed ✅'
             ) : (
-              'Notify Me'
+              'Send Notification'
             )}
           </button>
         </form>
