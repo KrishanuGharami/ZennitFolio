@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { AnimatedSkills } from '@/components/animated-skills';
 
-const placeholderAvatar = 'https://i.ibb.co/7CXZgQ6/image.png';
+const placeholderAvatar = 'https://image2url.com/images/1760246740505-a8978036-fdb7-4071-a9ae-6d7fb82b36cc.jpg';
 
 export function AboutSection() {
   return (
