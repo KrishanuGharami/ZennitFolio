@@ -148,7 +148,7 @@ yarn dev
 
 -  Have questions or want to collaborate ?
   
--  Feel free to reach out via the Contact Form on the site.
+-  Feel free to reach out to me: 
 
 ### 🌐 Links
 
