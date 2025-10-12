@@ -170,7 +170,7 @@ yarn dev
 
 -  Radix UI
 
--  Lucid
+-  Lucide Icons
   
 -  Google Genkit
 
