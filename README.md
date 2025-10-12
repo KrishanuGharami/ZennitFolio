@@ -1,34 +1,144 @@
-ZennitFolio is a sleek, modern, and fully responsive creative portfolio website template. It is designed for developers, designers, and creative professionals to showcase their work, skills, and services in an elegant and professional manner.
+# 🧿 ZennitFolio
 
-This project is built with a powerful, modern tech stack including Next.js, React, Tailwind CSS, and ShadCN UI components, ensuring a fast, scalable, and maintainable application. It features a dark, elegant theme with vibrant accent colors to create an engaging user experience.
+**ZennitFolio** is a sleek, modern, and fully responsive **portfolio website template** built for developers, designers, and creative professionals. It’s designed to help you showcase your work, skills, and services in an elegant and engaging manner.
 
-A standout feature is the AI Style Guide Generator, a tool that leverages Google's generative AI to analyze website URLs and automatically generate a cohesive design style guide, demonstrating the integration of AI into modern web applications.
+Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 
-Modern & Responsive Design: A fully responsive single-page layout that looks great on all devices.
-AI-Powered Tool: Includes a unique "AI Style Guide Generator" that uses Google's Genkit to create style guides from website URLs.
-Interactive Project Gallery: Showcase your work with a clean, grid-based gallery. Clicking on a project opens a detailed modal view with more information and technologies used.
-Engaging UI/UX: Smooth scrolling, subtle animations, and a polished dark-mode interface.
-Key Sections:
-Home: A stunning hero section with an email capture form.
-About: A brief introduction with an animated skills showcase.
-Projects: A gallery to display your best work.
-Services: A section to highlight the services you offer.
-Contact: A fully functional contact form for inquiries.
-Built with a Modern Stack: Leverages the best of the React ecosystem for a top-tier developer and user experience.
-This project utilizes a wide array of pre-built, accessible, and customizable UI components from ShadCN UI, which are built on top of Radix UI and styled with Tailwind CSS.
+---
 
-Layout & Navigation:
-Card: For structuring content in sections like Projects, Services, and the AI tool.
-Sheet: For the mobile navigation menu.
-Dialog: Used for the project details modal.
-Forms & Input:
-Button: Used for calls-to-action, navigation, and form submissions.
-Input: For standard text and email fields.
-Textarea: For the multi-line message field in the contact form and URL input for the AI tool.
-Form: Built with react-hook-form and zod for robust form handling and validation.
-Feedback & Display:
-Toast: To provide non-intrusive feedback for actions like form submission.
-Badge: To display project tags and technologies.
-Image (from Next.js): For optimized image loading.
-Icons:
-lucide-react: For a clean and consistent set of icons used throughout the application.
+## ✨ Features
+
+- ⚡ **Modern & Responsive Design** – Fully responsive layout that looks great across all devices.
+- 🧠 **AI Style Guide Generator** – Built-in AI-powered tool using **Google's Genkit** to generate design style guides from website URLs.
+- 🖼️ **Interactive Project Gallery** – Grid-based gallery with modals for project details and tech stack highlights.
+- 🎯 **Polished UI/UX** – Smooth scrolling, subtle animations, and a beautiful dark theme with vibrant accents.
+- 💡 **Engaging Sections** – Includes Hero, About, Projects, Services, and Contact, all built with modern UI components.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology    | Description                                     |
+|---------------|-------------------------------------------------|
+| **Next.js**   | React framework for SSR & routing               |
+| **React**     | JavaScript library for building UIs             |
+| **Tailwind CSS** | Utility-first CSS framework                  |
+| **ShadCN UI** | Accessible and composable UI components         |
+| **ZennitUI**  | Custom components (Hero section, etc.)          |
+| **Radix UI**  | Low-level UI primitives for accessibility       |
+| **Lucide Icons** | Clean, consistent icon set                   |
+| **react-hook-form + zod** | Form management & validation       |
+| **Genkit (Google)** | AI integration for the Style Guide Tool   |
+
+---
+
+## 🧪 Key Features Breakdown
+
+### 🔮 AI Style Guide Generator
+> A unique feature powered by **Google Genkit**. Input a website URL and the tool will analyze the site to generate a style guide including:
+- Primary colors
+- Font styles
+- Layout insights
+
+### 🖼️ Projects Section
+- Grid layout with smooth hover effects
+- Modal dialog with project descriptions and technologies used
+- Uses `Dialog` from ShadCN UI for detail views
+
+### 🧑‍💼 About & Services
+- Animated skills section
+- Highlight key services with cards and icons
+
+### ✉️ Contact
+- Fully functional contact form
+- Validated using `zod`
+- Feedback via `toast` notifications
+
+---
+
+## 📁 Folder Structure
+.
+├── components/ # Reusable UI components (Buttons, Cards, etc.)
+├── features/ # AI tool, Projects, Contact form logic
+├── pages/ # Next.js routes
+├── public/ # Static assets and images
+├── styles/ # Tailwind and global styles
+├── utils/ # Helpers and constants
+├── app/ # App directory with layout and sections
+└── README.md
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/KrishanuGharami/ZennitFolio.git
+cd ZennitFolio
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+# or
+yarn install
+```
+
+### 3. Run the Development Server
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+## 🧩 UI Components Used
+
+### From ShadCN UI
+
+-  Card – Used in Projects, Services, and AI tool
+-  Sheet – Mobile navigation
+-  Dialog – Project modals
+-  Button, Input, Textarea, Form – Various forms
+-  Toast – Feedback messages
+-  Badge – Tech tags in project cards
+
+### From ZennitUI
+
+-  Hero Component
+
+-    Waitlist landing page with purple gradient background
+-    Designed by Team Zennit
+
+| Home                                             | AI Tool                                                | Projects                                                 |
+| ------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------- |
+| ![Home](https://zennitfolio.vercel.app/home.png) | ![AI Tool](https://zennitfolio.vercel.app/ai-tool.png) | ![Projects](https://zennitfolio.vercel.app/projects.png) |
+
+### 📮 Contact
+
+-  Have questions or want to collaborate ?
+-  Feel free to reach out via the Contact Form on the site.
+
+### 🌐 Links
+
+-  🔗 Live Website: zennitfolio.vercel.app
+
+-  🧑‍💻 GitHub Repo: github.com/KrishanuGharami/ZennitFolio
+
+### 🙌 Acknowledgements
+
+-  Next.js
+
+-  Tailwind CSS
+
+-  ShadCN UI
+
+-  ZennitUI
+
+-  Google Genkit
+
+Made with ❤️ by Krishanu Gharami
+
+
