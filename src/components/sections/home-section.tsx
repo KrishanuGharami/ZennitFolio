@@ -49,7 +49,7 @@ export function HomeSection() {
       <main className="relative z-10 text-center px-6 mt-10">
         {/* Badge */}
         <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-black/40 border border-gray-700 text-sm mb-6">
-          <span>ZennitUI</span>
+          <span>ZennitUI Front-end Battle 2025</span>
         </div>
 
         {/* Headings */}
