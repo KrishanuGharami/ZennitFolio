@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Zenithfolio | Creative Portfolio',
-  description: 'A sleek, modern creative portfolio website for Zenithfolio.',
+  title: 'ZennitFolio | Creative Portfolio',
+  description: 'A sleek, modern creative portfolio website for ZennitFolio.',
 };
 
 export default function RootLayout({
@@ -15,6 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="icon" href="https://image2url.com/images/1760290915374-5e94ef86-ec9e-4685-bf43-b8e2ddae8882.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
