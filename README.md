@@ -12,7 +12,7 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 - 🧠 **AI Style Guide Generator** – Built-in AI-powered tool using **Google's Genkit** to generate design style guides from website URLs.
 - 🖼️ **Interactive Project Gallery** – Grid-based gallery with modals for project details and tech stack highlights.
 - 🎯 **Polished UI/UX** – Smooth scrolling, subtle animations, and a beautiful dark theme with vibrant accents.
-- 💡 **Engaging Sections** – Includes Hero, About, Projects, Services, and Contact, all built with modern UI components.
+- 💡 **Engaging Sections** – Includes Hero, About, Projects, Services, and Contact, all built with modern UI components like ZennitUI & ShadCN UI.
 
 ---
 
@@ -23,7 +23,7 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 | **Next.js**   | React framework for SSR & routing               |
 | **React**     | JavaScript library for building UIs             |
 | **Tailwind CSS** | Utility-first CSS framework                  |
-| **ZennitUI**  | Custom components (Hero section, etc.)         |
+| **ZennitUI**  | Custom components (Hero section, Home Page etc.) |
 | **ShadCN UI** | Accessible and composable UI components          |
 | **Radix UI**  | Low-level UI primitives for accessibility       |
 | **Lucide Icons** | Clean, consistent icon set                   |
