@@ -23,8 +23,8 @@ Live Demo: [zennitfolio.vercel.app](https://zennitfolio.vercel.app)
 | **Next.js**   | React framework for SSR & routing               |
 | **React**     | JavaScript library for building UIs             |
 | **Tailwind CSS** | Utility-first CSS framework                  |
-| **ShadCN UI** | Accessible and composable UI components         |
-| **ZennitUI**  | Custom components (Hero section, etc.)          |
+| **ZennitUI**  | Custom components (Hero section, etc.)         |
+| **ShadCN UI** | Accessible and composable UI components          |
 | **Radix UI**  | Low-level UI primitives for accessibility       |
 | **Lucide Icons** | Clean, consistent icon set                   |
 | **react-hook-form + zod** | Form management & validation       |
@@ -135,9 +135,11 @@ yarn dev
 
 -  Tailwind CSS
 
+-  ZennitUI
+
 -  ShadCN UI
 
--  ZennitUI
+
 
 -  Google Genkit
 
